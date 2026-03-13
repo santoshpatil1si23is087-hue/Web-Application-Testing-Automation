@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - QA Automation Sandbox</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Create an Account</h2>
+        <p class="subtitle">Join us for your testing sandbox.</p>
+        
+        <form id="registerForm" onsubmit="return validateRegisterForm(event)" novalidate>
+            <div class="form-group">
+                <label for="regUsername">Username</label>
+                <input type="text" id="regUsername" name="regUsername" placeholder="Choose a username">
+                <div class="error-message" id="regUsernameError"></div>
+            </div>
+            
+            <div class="form-group">
+                <label for="regEmail">Email Address</label>
+                <input type="email" id="regEmail" name="regEmail" placeholder="Enter your email">
+                <div class="error-message" id="regEmailError"></div>
+            </div>
+            
+            <div class="form-group">
+                <label for="regPassword">Password</label>
+                <input type="password" id="regPassword" name="regPassword" placeholder="Create a password">
+                <div class="error-message" id="regPasswordError"></div>
+            </div>
+            
+            <div class="form-group">
+                <label for="regConfirmPassword">Confirm Password</label>
+                <input type="password" id="regConfirmPassword" name="regConfirmPassword" placeholder="Confirm your password">
+                <div class="error-message" id="regConfirmPasswordError"></div>
+            </div>
+            
+            <div class="form-group checkbox-group">
+                <input type="checkbox" id="termsCheck" name="termsCheck">
+                <label for="termsCheck">I agree to the terms and conditions</label>
+                <div class="error-message" id="termsError"></div>
+            </div>
+            
+            <div class="form-group">
+                <button type="submit" id="registerBtn">Register</button>
+            </div>
+            
+            <div class="form-footer">
+                <p>Already have an account? <a href="index.html" id="loginLink">Sign in</a></p>
+            </div>
+            
+            <!-- Success message container for testing purposes -->
+            <div class="success-message" id="registerSuccess" style="display: none;">
+                Registration successful! You can now sign in.
+            </div>
+        </form>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
